@@ -21,6 +21,12 @@ each node have location ([3D Point](https://github.com/bargoldenberg/Ex2_OOP/blo
 
 # [Agents](https://github.com/bargoldenberg/Ex4_OOP/blob/main/src/Agents.java)
 
+Agent is a **new** class (Compare to Ex2_OOP).<br/>
+this class represent a list of [Agents](https://sm.ign.com/ign_ap/screenshot/default/ashwins_78um.jpg). <br/>
+each [Agent](https://github.com/bargoldenberg/Ex4_OOP/blob/main/src/Agent.java) has id (int), source (int), destination (int), speed (double), Position (3D Point). <br/>
+
+p.s. there is also a  class named 'AgentClass' for json parsing. 
+
 # [Pokemons](https://github.com/bargoldenberg/Ex4_OOP/blob/main/src/Pokemons.java)
 
 # [GUI](https://github.com/bargoldenberg/Ex4_OOP/blob/main/GraphGUI/GUI.java)
