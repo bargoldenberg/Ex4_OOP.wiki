@@ -37,4 +37,12 @@ each Pokemon has value (double), type (int), Position (Point 3D).
 # [GUI](https://github.com/bargoldenberg/Ex4_OOP/blob/main/GraphGUI/GUI.java)
 this class builds a gui that displays the graph and the algorithm preforming in real-time.
 
+![GUISCREENSHOT](https://user-images.githubusercontent.com/89586016/148658287-1cda6c44-b6f3-4b84-a8b9-7a4eec6d8150.png)
+
+# Class Diagram
+
+![ex4diagram](https://user-images.githubusercontent.com/89586016/148658268-7aa288ec-3cad-4ac2-935a-33f9d701f5ea.png)
+
+# Let's Catch Them All ! 
+
 ![pic](https://tm.ibxk.com.br/2016/07/19/19183755227514.jpg?ims=1120x420)
