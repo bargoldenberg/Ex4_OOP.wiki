@@ -17,7 +17,7 @@ each edge have source (int), destination (int), weight (double), info (String), 
 # [MyNode](https://github.com/bargoldenberg/Ex4_OOP/blob/main/Graph/MyNode.java)
 
 This is the same [node](https://github.com/bargoldenberg/Ex2_OOP/blob/main/src/Graph/MyNode.java) implementation as Ex2. <br/>
-each node have location ([3D Point](https://github.com/bargoldenberg/Ex2_OOP/blob/main/src/Graph/Point3D.java)), key (int), weight (double),  info (String), tag (int), and two ArrayLists<Integer> --> one for edges that goes in the 
+each node have location ([3D Point](https://github.com/bargoldenberg/Ex2_OOP/blob/main/src/Graph/Point3D.java)), key (int), weight (double),  info (String), tag (int), and two ArrayLists<Integer> --> one for edges that goes in (their source) ,one for edges that goes out (their destination).<br/>  
 
 # [Agents](https://github.com/bargoldenberg/Ex4_OOP/blob/main/src/Agents.java)
 
