@@ -11,7 +11,13 @@ Specifically for this game, we added functions such as [catchThemAll, BestPath, 
 
 # [MyEdge](https://github.com/bargoldenberg/Ex4_OOP/blob/main/Graph/MyEdge.java)
 
+This is the same [edge](https://github.com/bargoldenberg/Ex2_OOP/blob/main/src/Graph/MyEdge.java) implementation as Ex2. <br/>
+each edge have source (int), destination (int), weight (double), info (String), tag (int), key (ArrayList<Integer>).<br/>
+
 # [MyNode](https://github.com/bargoldenberg/Ex4_OOP/blob/main/Graph/MyNode.java)
+
+This is the same [node](https://github.com/bargoldenberg/Ex2_OOP/blob/main/src/Graph/MyNode.java) implementation as Ex2. <br/>
+each node have location ([3D Point](https://github.com/bargoldenberg/Ex2_OOP/blob/main/src/Graph/Point3D.java)), key (int), weight (double),  info (String), tag (int), and two ArrayLists<Integer> --> one for edges that goes in the 
 
 # [Agents](https://github.com/bargoldenberg/Ex4_OOP/blob/main/src/Agents.java)
 
