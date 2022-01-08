@@ -29,5 +29,10 @@ p.s. there is also a  class named 'AgentClass' for json parsing.
 
 # [Pokemons](https://github.com/bargoldenberg/Ex4_OOP/blob/main/src/Pokemons.java)
 
+Pokemons is a **new** class (Compare to Ex2_OOP).<br/>
+this class represent a list of [Pokemon](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr9H59iExgTMcNCYaf5dQHSmNLvyHouosKQQ&usqp=CAU). <br/>
+each Pokemon has value (double), type (int), Position (Point 3D).
+
+
 # [GUI](https://github.com/bargoldenberg/Ex4_OOP/blob/main/GraphGUI/GUI.java)
 
