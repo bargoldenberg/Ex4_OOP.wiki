@@ -3,8 +3,8 @@ In fact, most of the algorithms are the same as the [Ex2_OOP algorithms](https:/
 # catchThemAll
 `public void catchThemAll(Pokemons p,ArrayList<Integer> headNodes,int sourceNode){...}`
 
-
-
+This function gets list of Pokemons, ArrayList of nodes and source node (as Int).<br/>
+The function is go through the path and retag the Caught argument in each Pokemon on the way to True (indicate he is about to be catch).  
 
 # BestPath
 `public ArrayList<Integer> BestPath(Pokemons p, Agent a){...}`
@@ -14,3 +14,6 @@ For each pokemon in the set,  it first check if the pokemon is about to be cough
 
 # nextPos
 `public ArrayList<ArrayList<Integer>> nextPos(Pokemons p, Agents a){...}`
+
+this function returns ArrayList of ArrayLists (yes it is weird). for each Agent it check if he is moving,  if it does - do nothing, if it doesn't it will send him to `BestPath` and add the path (ArrayList) to the allPaths list (ArrayList as well).<br/>
+In the end it returns the best path for each Agent that isn't moving. 
