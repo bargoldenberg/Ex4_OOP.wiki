@@ -14,3 +14,5 @@ so now all you have to do is go to the ([src/ex4_java_client](https://github.com
  you will see GUI that indicate the game status. <br/>
 
 In the end you will have a full score bar on your terminal (and it will close the game server).
+
+![pic](https://i.gadgets360cdn.com/large/pokemon_unite_mobile_android_ios_pikachu_1629372652414.jpg)
