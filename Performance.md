@@ -3,7 +3,7 @@
 1. **Case 0:**    Moves: 296 , Grade: 85 , Game level: 0 <br/>
 2. **Case 1:**    Moves:593  , Grade: 320, Game level:  1<br/>
 3. **Case 2:**    Moves:296  , Grade: 262, Game level:  2<br/>
-4. **Case 3:**    Moves:  , Grade:  , Game level:  3<br/>
+4. **Case 3:**    Moves:593 , Grade:667 , Game level:  3<br/>
 5. **Case 4:**    Moves:  , Grade:  , Game level:  4<br/>
 6. **Case 5:**    Moves:  , Grade:  , Game level:  5<br/>
 7. **Case 6:**    Moves:  , Grade:  , Game level:  6<br/>
