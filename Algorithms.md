@@ -17,3 +17,6 @@ For each pokemon in the set,  it first check if the pokemon is about to be cough
 
 this function returns ArrayList of ArrayLists (yes it is weird). for each Agent it check if he is moving,  if it does - do nothing, if it doesn't it will send him to `BestPath` and add the path (ArrayList) to the allPaths list (ArrayList as well).<br/>
 In the end it returns the best path for each Agent that isn't moving. 
+
+
+![pic](https://i.pinimg.com/originals/85/72/4d/85724d7e6b57ce2ec2c5b842136c4a13.png)
