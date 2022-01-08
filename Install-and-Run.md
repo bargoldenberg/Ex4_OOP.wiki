@@ -10,7 +10,7 @@ follow commend: `java -jar ./Ex4_server_v0.0.jar`
 ---> Now the terminal should give you the message: _server started!_ .
 # Step 3
 Now the server started and we are [ready to go!](https://www.youtube.com/watch?v=flTB51LzvnY&ab_channel=ImTrash) <br/>
-so now all you have to do is go to the ([src/ex4_java_client](https://github.com/bargoldenberg/Ex4_OOP/tree/main/src/ex4_java_client)) package, open up [StudentCode.java](https://github.com/bargoldenberg/Ex4_OOP/blob/main/src/ex4_java_client/StudentCode.java) and press run.
+so now all you have to do is go to the ([src](https://github.com/bargoldenberg/Ex4_OOP/tree/main/src/ex4_java_client)) package, open up [PokeMain.java.java](https://github.com/bargoldenberg/Ex4_OOP/blob/main/src/ex4_java_client/StudentCode.java) and press run.
  you will see GUI that indicate the game status. <br/>
 
 In the end you will have a full score bar on your terminal (and it will close the game server).
