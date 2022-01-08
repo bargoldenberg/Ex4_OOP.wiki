@@ -3,7 +3,7 @@
 
 Welcome to **Ex4_OOP** - the Last task in OOP course in Ariel University.
 
-This documentation is the main source of documentation for this task, and we encouraging you o read it first.
+This documentation is the main source of documentation for this task, and we encouraging you to read it first.
 
 This project is about Graph theory, Pokemons and more!.<br/>
 here we continue [Ex2_OOP](https://github.com/bargoldenberg/Ex2_OOP), we use the graph (MyDWG) and the graph algorithms (MyDWG_Algo) in Ex2.<br/>
