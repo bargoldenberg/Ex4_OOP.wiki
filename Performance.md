@@ -10,7 +10,7 @@
 8. **Case 7:**    Moves: 593 , Grade: 218  , Game level:  7<br/>
 9. **Case 8:**    Moves: 296 , Grade: 49 , Game level:  8<br/>
 10. **Case 9:**   Moves: 593 , Grade: 293 , Game level:  9<br/>
-11. **Case 10:** Moves:  , Grade:  , Game level:  10<br/>
+11. **Case 10:** Moves: 297 , Grade: 84 , Game level:  10<br/>
 12. **Case 11:** Moves:  , Grade:  , Game level:  11<br/>
 13. **Case 12:** Moves:  , Grade:  , Game level:  12<br/>
 14. **Case 13:** Moves:  , Grade:  , Game level:  13<br/>
