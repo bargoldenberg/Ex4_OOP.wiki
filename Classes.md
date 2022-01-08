@@ -43,6 +43,6 @@ this class builds a gui that displays the graph and the algorithm preforming in 
 
 ![ex4diagram](https://user-images.githubusercontent.com/89586016/148658268-7aa288ec-3cad-4ac2-935a-33f9d701f5ea.png)
 
-# [Let's Catch Them All !](https://www.youtube.com/watch?v=1w_pJ2a5Jt0&ab_channel=%D7%90%D7%99%D7%AA%D7%99%D7%92%D7%9C-ItaiGal) 
+# [Let's Catch Them All !](https://www.youtube.com/watch?v=zFqZggMcq34&ab_channel=TerminalMontage) 
 
 ![pic](https://tm.ibxk.com.br/2016/07/19/19183755227514.jpg?ims=1120x420)
