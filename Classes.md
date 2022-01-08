@@ -1,14 +1,21 @@
-# MyDWG
+# [MyDWG](https://github.com/bargoldenberg/Ex4_OOP/blob/main/Graph/MyDWG.java)
 
-# MyDWG_Algo
+This is the same [graph](https://github.com/bargoldenberg/Ex2_OOP/blob/main/src/Graph/MyDWG.java) as Ex2, but with some improvements (for the sake of this game). <br/>
+basically this is representation of a directed weighted graph, with two sets (HashMap) - one for nodes ([MyNode](https://github.com/bargoldenberg/Ex4_OOP/blob/main/Graph/MyNode.java)) and one for edges ([MyEdge](https://github.com/bargoldenberg/Ex4_OOP/blob/main/Graph/MyEdge.java)). <br/>
 
-# MyEdge
+# [MyDWG_Algo](https://github.com/bargoldenberg/Ex4_OOP/blob/main/Graph/MyDWG_Algo.java)
 
-# MyNode
+This is the same [graph algorithems](https://github.com/bargoldenberg/Ex2_OOP/blob/main/src/Graph/MyDWG_Algo.java) as Ex2, but with some improvements (for the sake of this game). <br/>
+It has algorithems such as shortest path (Dijkstra) and TCP problem implementation (with a greedy algorithm). <br/>
+Specifically for this game, we added functions such as [catchThemAll, BestPath, nextPos and more](https://github.com/bargoldenberg/Ex4_OOP/wiki/Algorithms#catchthemall).
 
-# Agents
+# [MyEdge](https://github.com/bargoldenberg/Ex4_OOP/blob/main/Graph/MyEdge.java)
 
-# Pokemons
+# [MyNode](https://github.com/bargoldenberg/Ex4_OOP/blob/main/Graph/MyNode.java)
 
-# GUI
+# [Agents](https://github.com/bargoldenberg/Ex4_OOP/blob/main/src/Agents.java)
+
+# [Pokemons](https://github.com/bargoldenberg/Ex4_OOP/blob/main/src/Pokemons.java)
+
+# [GUI](https://github.com/bargoldenberg/Ex4_OOP/blob/main/GraphGUI/GUI.java)
 
